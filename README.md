@@ -72,4 +72,11 @@ we love long-term reproducibility.
 
 since this Quarto extension is not the only place i use my Typst templates, i tried to centrally manage them using git submodules.
 but since GitHub doesn’t include the submodules contents in the repos zip-archive and Quarto downloads the zip-archive instead of cloning through git, the submodules contents don’t end up in the project after installing a Quarto extension.
-so for now we manually copy if there are any changes to the templates.
+so for now, we manually copy if there are any changes to the templates.
+
+
+## todos
+
+- [ ] upgrade typst templates to use typst compiler >v0.14.0 features
+  set minimum quarto version to ensure these typst features work
+
